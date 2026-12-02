@@ -127,6 +127,7 @@ docs/HANDOFF-EXAMPLE.md the St. Elizabeth farmer's summary, as the loan officer 
 tools/check-conflicts.js lists where sources disagree and which wins
 docs/CONFLICTS.md the conflict table
 docs/DBJ-MICROFINANCE-CONTEXT.md how DBJ funding reaches MFIs, with the team's confidence tags
+docs/REQUIREMENTS-CHECKLIST.md 25 requirements for M5, ORBIT and CEF, with evidence and confidence
 data/test-profiles.json made-up test businesses and expected matches
 docs/ROADMAP.md       one-page roadmap for DBJ
 docs/DEMO-SCRIPT.md   2-minute demo script
