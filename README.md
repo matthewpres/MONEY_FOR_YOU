@@ -43,7 +43,8 @@ Open Door is DBJ's prequalification funnel. It turns the many businesses who hea
    - which lenders to visit, with microfinance and credit unions first for micro or informal businesses
    - a plain-words explainer for each hard term (collateral, guarantee, microfinance, grace period, Tax Compliance Letter, why not DBJ directly)
    - the source and the date it was checked
-4. "Show this to the loan officer": a short summary the owner copies or shows at the counter, so the first meeting starts in the right place. It includes the readiness level and any gaps.
+4. A tickable checklist of what to bring, from the team's 25-item list (M5, ORBIT and CEF items show only when those programmes match). Ticks stay on the phone. Items are English-only for now.
+5. "Show this to the loan officer": a short summary the owner copies or shows at the counter, so the first meeting starts in the right place. It includes the readiness level and any gaps.
 5. Honest gaps: if the business isn't registered, it offers no loan and shows the steps to get ready. If it is too large or needs more than J$50 million, it says what to do instead.
 6. Sources shown and ranked: every rule says where it came from. DBJ's own word beats its public pages, which beat press reports, which beat anything else. When DBJ confirms a rule, it goes in as an override and the card shows "Rule updated" with the source and date (see docs/CONFLICTS.md).
 
@@ -128,6 +129,7 @@ tools/check-conflicts.js lists where sources disagree and which wins
 docs/CONFLICTS.md the conflict table
 docs/DBJ-MICROFINANCE-CONTEXT.md how DBJ funding reaches MFIs, with the team's confidence tags
 docs/REQUIREMENTS-CHECKLIST.md 25 requirements for M5, ORBIT and CEF, with evidence and confidence
+tools/check-checklist.js checks the checklist data and which items show for which results
 data/test-profiles.json made-up test businesses and expected matches
 docs/ROADMAP.md       one-page roadmap for DBJ
 docs/DEMO-SCRIPT.md   2-minute demo script

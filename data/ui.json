@@ -47,7 +47,12 @@
   "widen": "To open more options",
   "firstStep": "Your first step this week",
   "sumName": "Business name:",
-  "sumContact": "Contact (phone or email):"
+  "sumContact": "Contact (phone or email):",
+  "checklist": "Your checklist",
+  "checklistHelp": "Tick what you already have. Your ticks stay on this phone.",
+  "checklistCount": "{a} of {b} ready",
+  "checklistNote": "From the Impact Lab team's checklist, December 2026. Your lender may ask for more.",
+  "checklistEn": ""
  },
  "es": {
   "brand": "Open Door",
@@ -79,7 +84,12 @@
   "widen": "Para abrir más opciones",
   "firstStep": "Su primer paso esta semana",
   "sumName": "Nombre del negocio:",
-  "sumContact": "Contacto (teléfono o correo):"
+  "sumContact": "Contacto (teléfono o correo):",
+  "checklist": "Su lista",
+  "checklistHelp": "Marque lo que ya tiene. Sus marcas se quedan en este teléfono.",
+  "checklistCount": "{a} de {b} listos",
+  "checklistNote": "De la lista del equipo del Impact Lab, diciembre 2026. Su prestamista puede pedir más.",
+  "checklistEn": "Los elementos están en inglés por ahora."
  },
  "fr": {
   "brand": "Open Door",
@@ -111,7 +121,12 @@
   "widen": "Pour ouvrir plus d'options",
   "firstStep": "Votre première étape cette semaine",
   "sumName": "Nom de l'entreprise :",
-  "sumContact": "Contact (téléphone ou e-mail) :"
+  "sumContact": "Contact (téléphone ou e-mail) :",
+  "checklist": "Votre liste",
+  "checklistHelp": "Cochez ce que vous avez déjà. Vos coches restent sur ce téléphone.",
+  "checklistCount": "{a} sur {b} prêts",
+  "checklistNote": "D'après la liste de l'équipe de l'Impact Lab, décembre 2026. Votre prêteur peut demander plus.",
+  "checklistEn": "Les éléments sont en anglais pour l'instant."
  },
  "ht": {
   "brand": "Open Door",
@@ -143,6 +158,11 @@
   "widen": "Pou louvri plis opsyon",
   "firstStep": "Premye etap ou semèn sa a",
   "sumName": "Non biznis la:",
-  "sumContact": "Kontak (telefòn oswa imèl):"
+  "sumContact": "Kontak (telefòn oswa imèl):",
+  "checklist": "Lis ou",
+  "checklistHelp": "Make sa ou deja genyen. Maks ou yo rete sou telefòn sa a.",
+  "checklistCount": "{a} sou {b} pare",
+  "checklistNote": "Nan lis ekip Impact Lab la, desanm 2026. Enstitisyon w la ka mande plis.",
+  "checklistEn": "Eleman yo an anglè pou kounye a."
  }
 }

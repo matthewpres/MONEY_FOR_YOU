@@ -853,7 +853,8 @@
     "fact:pool": "gov-press",
     "req:amount": "prototype",
     "fact:amount": "prototype"
-   }
+   },
+   "checklistGroup": "M5"
   },
   {
    "id": "m5-reboot",
@@ -989,7 +990,8 @@
    ],
    "ruleTiers": {
     "fact:pool": "gov-press"
-   }
+   },
+   "checklistGroup": "M5"
   },
   {
    "id": "m5-refinance",
@@ -1114,7 +1116,8 @@
    ],
    "ruleTiers": {
     "fact:pool": "gov-press"
-   }
+   },
+   "checklistGroup": "M5"
   },
   {
    "id": "orbit",
@@ -1314,7 +1317,8 @@
     "es": "La página del DBJ es de 2025: pregunte si hay fondos.",
     "fr": "La page DBJ date de 2025 : demandez s'il reste des fonds.",
     "ht": "Paj DBJ a soti 2025: mande si gen lajan toujou."
-   }
+   },
+   "checklistGroup": "ORBIT"
   },
   {
    "id": "agribiz",
@@ -1695,7 +1699,8 @@
     "es": "Guía anterior: comisión anual 2% + GCT; confirme.",
     "fr": "Ancien guide : frais annuels 2 % + GCT ; à confirmer.",
     "ht": "Ansyen gid: frè 2% + GCT chak ane; konfime."
-   }
+   },
+   "checklistGroup": "CEF"
   },
   {
    "id": "micro",
@@ -2983,5 +2988,489 @@
    "source": "Impact Lab group notes (2 Dec 2026)",
    "status": "unconfirmed: DBJ's current checklist asks at any amount"
   }
- ]
+ ],
+ "checklist": {
+  "source": "Impact Lab team checklist, 2 Dec 2026 (team-supplied, no source links). English only for now.",
+  "cats": {
+   "eligibility": {
+    "en": "Eligibility",
+    "es": "Requisitos",
+    "fr": "Conditions",
+    "ht": "Kondisyon"
+   },
+   "loan-sizing": {
+    "en": "Loan size",
+    "es": "Monto del préstamo",
+    "fr": "Montant du prêt",
+    "ht": "Gwosè prè a"
+   },
+   "access": {
+    "en": "Access",
+    "es": "Acceso",
+    "fr": "Accès",
+    "ht": "Aksè"
+   },
+   "documents": {
+    "en": "Documents",
+    "es": "Documentos",
+    "fr": "Documents",
+    "ht": "Dokiman"
+   },
+   "credit-enhancement": {
+    "en": "Collateral guarantee (CEF)",
+    "es": "Aval de garantía (CEF)",
+    "fr": "Garantie de crédit (CEF)",
+    "ht": "Garanti kredi (CEF)"
+   }
+  },
+  "conf": {
+   "certain": {
+    "en": "Confirmed",
+    "es": "Confirmado",
+    "fr": "Confirmé",
+    "ht": "Konfime"
+   },
+   "likely": {
+    "en": "Likely",
+    "es": "Probable",
+    "fr": "Probable",
+    "ht": "Pwobab"
+   },
+   "guessing": {
+    "en": "Confirm with lender",
+    "es": "Confirme con el prestamista",
+    "fr": "À confirmer avec le prêteur",
+    "ht": "Konfime ak enstitisyon an"
+   }
+  },
+  "items": [
+   {
+    "id": "ck01",
+    "group": [
+     "All"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Business registered in Jamaica"
+    },
+    "evidence": {
+     "en": "Certificate of incorporation or business name registration; farmers: RADA registration"
+    },
+    "note": {
+     "en": "DBJ general loan criterion"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck02",
+    "group": [
+     "All"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Valid Tax Compliance Letter"
+    },
+    "evidence": {
+     "en": "TCL from Tax Administration Jamaica, current at application date"
+    },
+    "note": {
+     "en": "DBJ general loan criterion. Most common deal-killer; apply early"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck03",
+    "group": [
+     "All"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Satisfactory credit history"
+    },
+    "evidence": {
+     "en": "Credit bureau report on business and principals; no loans in arrears"
+    },
+    "note": {
+     "en": "Required for M5 and CEF"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck04",
+    "group": [
+     "ORBIT",
+     "CEF"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Annual turnover of J$425M or less (MSME size)"
+    },
+    "evidence": {
+     "en": "Latest financial statements or tax returns"
+    },
+    "note": {
+     "en": "ORBIT and CEF cap. M5 also targets larger firms hit by the hurricane"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck05",
+    "group": [
+     "CEF"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Trading history: over 24 months (start-ups over 12 months)"
+    },
+    "evidence": {
+     "en": "Registration date plus 12 to 24 months of trading records"
+    },
+    "note": {
+     "en": "From DBJ CEF criteria; AFIs may apply stricter rules"
+    },
+    "conf": "likely"
+   },
+   {
+    "id": "ck06",
+    "group": [
+     "M5"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Demonstrable impact from Hurricane Melissa"
+    },
+    "evidence": {
+     "en": "Damage photos, loss assessment, insurance claim, before/after revenue figures"
+    },
+    "note": {
+     "en": "The criterion is certain. The exact evidence lenders accept is a guess."
+    },
+    "conf": "guessing"
+   },
+   {
+    "id": "ck07",
+    "group": [
+     "M5"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Use of funds fits M5: stabilisation, working capital, refinancing, asset replacement, repairs"
+    },
+    "evidence": {
+     "en": "Use-of-funds schedule with quotes and invoices"
+    },
+    "note": {
+     "en": ""
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck08",
+    "group": [
+     "ORBIT"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Sector is manufacturing, agro-processing, health, or creative industries"
+    },
+    "evidence": {
+     "en": "Business description; sector licences where relevant"
+    },
+    "note": {
+     "en": "Per DBJ ORBIT page"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck09",
+    "group": [
+     "ORBIT"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "At least 60% of loan goes to equipment or machinery"
+    },
+    "evidence": {
+     "en": "Supplier quotations / pro forma invoices for equipment"
+    },
+    "note": {
+     "en": ""
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck10",
+    "group": [
+     "ORBIT"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Project expands capacity, replicates, or enters new markets"
+    },
+    "evidence": {
+     "en": "Growth plan showing added output, new markets or exports"
+    },
+    "note": {
+     "en": ""
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck11",
+    "group": [
+     "All"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Project is legal, technically feasible, financially viable, environmentally sound"
+    },
+    "evidence": {
+     "en": "Business plan with feasibility and cash flow analysis"
+    },
+    "note": {
+     "en": "DBJ general loan criterion"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck12",
+    "group": [
+     "All"
+    ],
+    "cat": "eligibility",
+    "req": {
+     "en": "Project creates jobs and earns or saves foreign exchange"
+    },
+    "evidence": {
+     "en": "Jobs created/saved and FX impact stated in the plan"
+    },
+    "note": {
+     "en": "DBJ general criterion; may be applied loosely under M5"
+    },
+    "conf": "likely"
+   },
+   {
+    "id": "ck13",
+    "group": [
+     "M5",
+     "ORBIT"
+    ],
+    "cat": "loan-sizing",
+    "req": {
+     "en": "Loan within limits: M5 up to J$50M; ORBIT up to J$30M"
+    },
+    "evidence": {
+     "en": "Loan request tied to costed needs"
+    },
+    "note": {
+     "en": "~8% fixed, up to 10 years for both"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck14",
+    "group": [
+     "ORBIT"
+    ],
+    "cat": "loan-sizing",
+    "req": {
+     "en": "Owner equity: ORBIT funds 90% of project cost"
+    },
+    "evidence": {
+     "en": "Proof of funds for the 10% contribution"
+    },
+    "note": {
+     "en": ""
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck15",
+    "group": [
+     "All"
+    ],
+    "cat": "access",
+    "req": {
+     "en": "Account or relationship at a participating AFI or MFI"
+    },
+    "evidence": {
+     "en": "Business banker contact at e.g. JN, JMMB, First Global, EXIM, VMBS"
+    },
+    "note": {
+     "en": "DBJ lends only through AFIs/MFIs. AFI makes the credit decision"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck16",
+    "group": [
+     "All"
+    ],
+    "cat": "documents",
+    "req": {
+     "en": "Valid ID and TRN for owners and directors"
+    },
+    "evidence": {
+     "en": "Government ID, TRN for each principal"
+    },
+    "note": {
+     "en": "Standard AFI requirement"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck17",
+    "group": [
+     "All"
+    ],
+    "cat": "documents",
+    "req": {
+     "en": "Financial statements"
+    },
+    "evidence": {
+     "en": "2 to 3 years, audited if available; management accounts year to date"
+    },
+    "note": {
+     "en": "Number of years varies by AFI"
+    },
+    "conf": "likely"
+   },
+   {
+    "id": "ck18",
+    "group": [
+     "All"
+    ],
+    "cat": "documents",
+    "req": {
+     "en": "Bank statements"
+    },
+    "evidence": {
+     "en": "Business account statements, typically 6 to 12 months"
+    },
+    "note": {
+     "en": "The usual period is a guess. Confirm with your lender."
+    },
+    "conf": "guessing"
+   },
+   {
+    "id": "ck19",
+    "group": [
+     "All"
+    ],
+    "cat": "documents",
+    "req": {
+     "en": "Cash flow projections"
+    },
+    "evidence": {
+     "en": "Monthly projections covering loan tenure or at least 3 years"
+    },
+    "note": {
+     "en": ""
+    },
+    "conf": "likely"
+   },
+   {
+    "id": "ck20",
+    "group": [
+     "All"
+    ],
+    "cat": "documents",
+    "req": {
+     "en": "Business plan or project proposal"
+    },
+    "evidence": {
+     "en": "Plan with use of funds, quotes, repayment capacity"
+    },
+    "note": {
+     "en": "Required where the AFI asks; expect it for ORBIT"
+    },
+    "conf": "likely"
+   },
+   {
+    "id": "ck21",
+    "group": [
+     "All"
+    ],
+    "cat": "documents",
+    "req": {
+     "en": "Collateral schedule"
+    },
+    "evidence": {
+     "en": "Titles, vehicle titles, plant and machinery, cash, securities, assigned life insurance"
+    },
+    "note": {
+     "en": "CEF covers the gap, not the whole requirement"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck22",
+    "group": [
+     "All"
+    ],
+    "cat": "documents",
+    "req": {
+     "en": "Regulatory permits and approvals"
+    },
+    "evidence": {
+     "en": "Sector licences, NEPA, parish/municipal approvals as applicable"
+    },
+    "note": {
+     "en": "Where applicable"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck23",
+    "group": [
+     "CEF"
+    ],
+    "cat": "credit-enhancement",
+    "req": {
+     "en": "CEF guarantee requested through the AFI"
+    },
+    "evidence": {
+     "en": "Ask banker to attach CEF; AFI approves under DBJ portfolio scheme"
+    },
+    "note": {
+     "en": "Borrower does not apply to DBJ directly"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck24",
+    "group": [
+     "CEF"
+    ],
+    "cat": "credit-enhancement",
+    "req": {
+     "en": "Guarantee coverage fits the loan"
+    },
+    "evidence": {
+     "en": "Collateral shortfall calculation"
+    },
+    "note": {
+     "en": "Up to 80% (M5) and up to 90% (ORBIT/small loans)"
+    },
+    "conf": "certain"
+   },
+   {
+    "id": "ck25",
+    "group": [
+     "CEF"
+    ],
+    "cat": "credit-enhancement",
+    "req": {
+     "en": "Budget for CEF fee"
+    },
+    "evidence": {
+     "en": "Include in cash flow"
+    },
+    "note": {
+     "en": "2% p.a. plus GCT on guaranteed amount; ORBIT allows fee financing"
+    },
+    "conf": "likely"
+   }
+  ]
+ }
 }

@@ -115,8 +115,16 @@
   };
   const tierName = (tier) => tx(((C.sourceTiers || {})[tier] || {}).label) || tier;
 
+  /* ---------- checklist ----------
+     Items marked "All" always show. Programme-specific items (M5, ORBIT, CEF) show only when
+     a programme in that group is among the results. */
+  const checklistFor = (ms, cfg = C) => {
+    const groups = new Set(ms.map((m) => m.p.checklistGroup).filter(Boolean));
+    return ((cfg.checklist || {}).items || []).filter((i) => i.group.includes('All') || i.group.some((g) => groups.has(g)));
+  };
+
   // Exposed so the tools/ scripts test the same engine the page uses.
-  window.OpenDoorEngine = { holds, match, applyOverrides, readiness };
+  window.OpenDoorEngine = { holds, match, applyOverrides, readiness, checklistFor };
 
   const lendersFor = (p, a) => {
     const small = ['micro'].includes(a.size) || ['no', 'working'].includes(a.registered);
@@ -230,6 +238,29 @@
     </section>`;
   };
 
+  const checklistBox = (ms) => {
+    const K = C.checklist, items = checklistFor(ms);
+    if (!K || !items.length) return '';
+    const done = store.get('od.check') || {};
+    const cats = Object.keys(K.cats).filter((c) => items.some((i) => i.cat === c));
+    const row = (i) => `<label class="ck"><input type="checkbox" data-ck="${esc(i.id)}"${done[i.id] ? ' checked' : ''}>
+      <span><b>${esc(tx(i.req))}</b><small>${esc(tx(i.evidence))}</small>
+      <small class="cf c-${esc(i.conf)}">${esc(tx(K.conf[i.conf]))}${tx(i.note) ? `: ${esc(tx(i.note))}` : ''}</small></span></label>`;
+    return `<section class="checklist">
+      <h3>${esc(t('checklist'))}</h3>
+      <p class="help">${esc(t('checklistHelp'))}</p>
+      <p class="count" id="ckcount" aria-live="polite"></p>
+      ${S.lang !== 'en' && t('checklistEn') ? `<p class="small">${esc(t('checklistEn'))}</p>` : ''}
+      ${cats.map((c) => `<h4>${esc(tx(K.cats[c]))}</h4>${items.filter((i) => i.cat === c).map(row).join('')}`).join('')}
+      <p class="src">${esc(t('checklistNote'))}</p>
+    </section>`;
+  };
+  const ckCount = () => {
+    const el = $('#ckcount'); if (!el) return;
+    const boxes = [...document.querySelectorAll('input[data-ck]')];
+    el.textContent = t('checklistCount').replace('{a}', boxes.filter((b) => b.checked).length).replace('{b}', boxes.length);
+  };
+
   const results = () => {
     const ms = match(S.answers);
     store.set('od.answers', S.answers);
@@ -242,6 +273,7 @@
         <p class="decide">${esc(t('decide'))}</p>
         ${gaps.map((n) => `<p class="note">${esc(tx(n.text))}${n.from ? ` <span class="small">(${esc(tierName(n.from.tier))}, ${esc(n.from.date)})</span>` : ''}</p>`).join('')}
         ${ms.slice(0, 4).map(card).join('')}
+        ${checklistBox(ms)}
         <section class="handoff">
           <h3>${esc(t('showLender'))}</h3>
           <pre id="sum">${esc(summary(ms))}</pre>
@@ -250,6 +282,7 @@
         </section>
         <button type="button" class="go" data-act="again">${esc(t('again'))}</button>
       </section>`;
+    ckCount();
     window.scrollTo(0, 0);
   };
 
@@ -272,6 +305,13 @@
         .then(() => { $('#copied').hidden = false; })
         .catch(() => { const r = document.createRange(); r.selectNodeContents($('#sum')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); });
     }
+  });
+
+  document.addEventListener('change', (e) => {
+    const k = e.target.dataset && e.target.dataset.ck; if (!k) return;
+    const done = store.get('od.check') || {};
+    if (e.target.checked) done[k] = 1; else delete done[k];
+    store.set('od.check', done); ckCount();
   });
 
   /* ---------- boot ---------- */

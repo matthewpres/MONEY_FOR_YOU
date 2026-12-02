@@ -87,6 +87,16 @@ details summary{font-weight:700;cursor:pointer;min-height:32px}
 .first{margin:8px 0 0}
 .handoff{background:var(--panel);border-radius:16px;padding:16px;margin:20px 0}
 .handoff pre{white-space:pre-wrap;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto}
+.checklist{margin:20px 0}
+.checklist h4{margin:18px 0 4px;font-size:15px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.count{font-weight:700;color:var(--leaf);margin:0 0 6px}
+.ck{display:flex;gap:14px;align-items:flex-start;padding:12px 2px;border-bottom:1px solid var(--line);min-height:56px;cursor:pointer}
+.ck input{flex:none;width:28px;height:28px;margin:2px 0 0;accent-color:var(--leaf)}
+.ck input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.ck b{display:block;font-size:17px}
+.ck small{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.ck input:checked+span b{color:var(--leaf)}
+.cf.c-guessing{color:var(--ink);font-weight:600}
 footer{border-top:1px solid var(--line);padding-block:16px 28px}
 footer p{font-size:13px;color:var(--mute);margin:0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
