@@ -1,0 +1,1629 @@
+{
+ "about": "Made-up business profiles for testing Open Door's matching. No real people or businesses. 'best' lists the programmes that should come first, worked out from DBJ's published eligibility (see basis and SOURCES.md); an empty list means no programme in the file should be offered. 'mustNotShow' lists programmes the business is not eligible for, which must not appear anywhere in the results. Updated 2 Dec after the group's notes: registration is required for every loan, and ORBIT ranks below M5. Each profile also states its readiness tier (now, next, eventually); p44 to p48 test the tiers; p49 to p54 sit either side of the J$2M tax-certificate line and the size limit of the lender small loans. Profiles p34 to p43 were written after the first test run and its rule fixes, as a fresh check.",
+ "checked": "2026-12-02",
+ "profiles": [
+  {
+   "id": "p01",
+   "story": "Baker in St. Elizabeth, roof and oven lost in the hurricane",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "agro",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "m5-rebuild"
+    ],
+    "mustNotShow": [],
+    "tier": "now"
+   },
+   "basis": "M5 Rebuild is for storm damage to premises and equipment, up to J$50M"
+  },
+  {
+   "id": "p02",
+   "story": "Westmoreland guest house rebuilding after the storm",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "tourism",
+    "size": "medium",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "30to50"
+   },
+   "expect": {
+    "best": [
+     "m5-rebuild"
+    ],
+    "mustNotShow": [
+     "orbit",
+     "micro"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Rebuild covers up to J$50M; ORBIT excludes tourism and caps at J$30M"
+  },
+  {
+   "id": "p03",
+   "story": "Storm-hit shop needs stock and cash to reopen",
+   "answers": {
+    "need": "restart",
+    "storm": "yes",
+    "sector": "retail",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "some",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "m5-reboot"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Reboot is working capital to restart after the storm"
+  },
+  {
+   "id": "p04",
+   "story": "Storm-hit factory wants to refinance an existing loan",
+   "answers": {
+    "need": "refinance",
+    "storm": "yes",
+    "sector": "manufacturing",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "m5-refinance"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Refinance replaces existing debt for storm-hit businesses"
+  },
+  {
+   "id": "p05",
+   "story": "Storm-hit firm wants to refinance more than J$50M",
+   "answers": {
+    "need": "refinance",
+    "storm": "yes",
+    "sector": "manufacturing",
+    "size": "medium",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "gt50"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "sme",
+     "orbit"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 is capped at J$50M; no J$ programme in the file fits, only the advice voucher and the USD-loan note"
+  },
+  {
+   "id": "p06",
+   "story": "Storm-hit hotel needs more than J$50M to rebuild, little collateral",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "tourism",
+    "size": "medium",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "gt50"
+   },
+   "expect": {
+    "best": [
+     "cef",
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "sme"
+    ],
+    "tier": "now"
+   },
+   "basis": "Above the M5 cap; the guarantee can support part of a larger bank loan"
+  },
+  {
+   "id": "p07",
+   "story": "Furniture maker buying a new machine",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "manufacturing",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "ORBIT is for equipment in manufacturing, up to J$30M"
+  },
+  {
+   "id": "p08",
+   "story": "Small lab buying equipment, some collateral",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "health",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "some",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "orbit"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "ORBIT covers health-sector equipment with a guarantee up to 90%"
+  },
+  {
+   "id": "p09",
+   "story": "Recording studio buying gear",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "creative",
+    "size": "small",
+    "age": "young",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "ORBIT covers the creative industries"
+  },
+  {
+   "id": "p10",
+   "story": "Juice and sauce processor growing output",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "agro",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit",
+     "agribiz"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "Agro-processing fits ORBIT (priority sector) and AgriBiz (agri value chain)"
+  },
+  {
+   "id": "p11",
+   "story": "Vegetable farmer expanding, no collateral",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "agri",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "agribiz"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "AgriBiz is DBJ's farm loan, up to J$40M with a 1-year grace period"
+  },
+  {
+   "id": "p12",
+   "story": "Poultry farmer buying a feed mixer",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "agri",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit",
+     "agribiz"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "Farm equipment fits ORBIT and AgriBiz"
+  },
+  {
+   "id": "p13",
+   "story": "Hardware store expanding",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "retail",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz"
+    ],
+    "tier": "now"
+   },
+   "basis": "Retail is outside ORBIT and AgriBiz; the DBJ/MOF SME loan fits"
+  },
+  {
+   "id": "p14",
+   "story": "IT services firm growing, no collateral",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "services",
+    "size": "small",
+    "age": "young",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "sme",
+     "cef"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz"
+    ],
+    "tier": "now"
+   },
+   "basis": "SME loan, with the Credit Enhancement Facility covering missing collateral"
+  },
+  {
+   "id": "p15",
+   "story": "Taxi operator buying a vehicle",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "transport",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz"
+    ],
+    "tier": "now"
+   },
+   "basis": "Transport is outside ORBIT; the SME loan fits"
+  },
+  {
+   "id": "p16",
+   "story": "Tour operator buying a bus, no collateral",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "tourism",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "sme",
+     "cef"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit"
+    ],
+    "tier": "now"
+   },
+   "basis": "Tourism is outside ORBIT; SME loan plus a guarantee"
+  },
+  {
+   "id": "p17",
+   "story": "Unregistered market vendor needing a small loan",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "retail",
+    "size": "micro",
+    "age": "established",
+    "registered": "no",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
+  },
+  {
+   "id": "p18",
+   "story": "Unregistered cook starting a food stall",
+   "answers": {
+    "need": "start",
+    "storm": "no",
+    "sector": "services",
+    "size": "micro",
+    "age": "new",
+    "registered": "no",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "eventually"
+   },
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
+  },
+  {
+   "id": "p19",
+   "story": "Hairdresser registering the business, small loan",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "services",
+    "size": "micro",
+    "age": "young",
+    "registered": "working",
+    "collateral": "none",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "next"
+   },
+   "basis": "Registration not finished: no loan yet; the advice voucher and the finish-registering steps"
+  },
+  {
+   "id": "p20",
+   "story": "Small firm needing help with a business plan",
+   "answers": {
+    "need": "help",
+    "storm": "no",
+    "sector": "services",
+    "size": "small",
+    "age": "young",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "cef",
+     "micro"
+    ],
+    "tier": "next"
+   },
+   "basis": "The Technical Assistance Voucher pays for business advice"
+  },
+  {
+   "id": "p21",
+   "story": "New registered design studio, first steps",
+   "answers": {
+    "need": "start",
+    "storm": "no",
+    "sector": "creative",
+    "size": "micro",
+    "age": "new",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "vta",
+     "micro"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "Startups get the advice voucher or a microfinance loan first"
+  },
+  {
+   "id": "p22",
+   "story": "Large manufacturer needing over J$50M",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "manufacturing",
+    "size": "large",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "gt50"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "now"
+   },
+   "basis": "Sales over J$425M exceed the MSME programmes; the app shows the USD-loan note"
+  },
+  {
+   "id": "p23",
+   "story": "Medium manufacturer, J$30-50M of equipment, no collateral",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "manufacturing",
+    "size": "medium",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "30to50"
+   },
+   "expect": {
+    "best": [
+     "cef"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "sme"
+    ],
+    "tier": "now"
+   },
+   "basis": "Above the ORBIT and SME caps; the guarantee supports a larger bank loan"
+  },
+  {
+   "id": "p24",
+   "story": "Factory rebuilding after a fire, not the hurricane",
+   "answers": {
+    "need": "rebuild",
+    "storm": "no",
+    "sector": "manufacturing",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit",
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 is for hurricane damage only; ORBIT or the SME loan fit"
+  },
+  {
+   "id": "p25",
+   "story": "Storm-hit workshop replacing a damaged machine",
+   "answers": {
+    "need": "equipment",
+    "storm": "yes",
+    "sector": "manufacturing",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "m5-rebuild"
+    ],
+    "mustNotShow": [
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Rebuild replaces storm-damaged equipment; ORBIT is nearly committed, so it ranks below M5"
+  },
+  {
+   "id": "p26",
+   "story": "Shop in a storm area that wants to expand, not recover",
+   "answers": {
+    "need": "grow",
+    "storm": "yes",
+    "sector": "retail",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 is for recovery, not growth; the SME loan fits"
+  },
+  {
+   "id": "p27",
+   "story": "Storm-hit business wanting advice before borrowing",
+   "answers": {
+    "need": "help",
+    "storm": "yes",
+    "sector": "services",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "cef",
+     "micro"
+    ],
+    "tier": "next"
+   },
+   "basis": "The advice voucher; no loan was asked for"
+  },
+  {
+   "id": "p28",
+   "story": "Unregistered fisher, boat damaged in the storm",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "agri",
+    "size": "micro",
+    "age": "established",
+    "registered": "no",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
+  },
+  {
+   "id": "p29",
+   "story": "Storm-hit restaurant needing cash to reopen",
+   "answers": {
+    "need": "restart",
+    "storm": "yes",
+    "sector": "tourism",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "m5-reboot"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Reboot is working capital after the storm"
+  },
+  {
+   "id": "p30",
+   "story": "Pharmacy growing to a second branch",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "health",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit",
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "Health is an ORBIT priority sector; the SME loan also fits"
+  },
+  {
+   "id": "p31",
+   "story": "Farmer whose crops and shed were destroyed by the storm",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "agri",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "m5-rebuild",
+     "agribiz"
+    ],
+    "mustNotShow": [],
+    "tier": "now"
+   },
+   "basis": "M5 Rebuild for storm damage; AgriBiz also fits farms"
+  },
+  {
+   "id": "p32",
+   "story": "Corner shop buying a freezer, small loan",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "retail",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "some",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "micro",
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit"
+    ],
+    "tier": "now"
+   },
+   "basis": "Small loans for micro businesses: microfinance or the SME loan"
+  },
+  {
+   "id": "p33",
+   "story": "Unregistered farmer growing, very small loan",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "agri",
+    "size": "micro",
+    "age": "established",
+    "registered": "no",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
+  },
+  {
+   "id": "p34",
+   "story": "Storm-hit bakery in Trelawny needing cash to reopen, unregistered",
+   "answers": {
+    "need": "restart",
+    "storm": "yes",
+    "sector": "agro",
+    "size": "micro",
+    "age": "established",
+    "registered": "no",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p35",
+   "story": "Craft brewery buying bottling equipment, some collateral",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "agro",
+    "size": "small",
+    "age": "young",
+    "registered": "yes",
+    "collateral": "some",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "Agro-processing equipment fits ORBIT",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p36",
+   "story": "Medium hotel refinancing after the storm, J$30-50M",
+   "answers": {
+    "need": "refinance",
+    "storm": "yes",
+    "sector": "tourism",
+    "size": "medium",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "30to50"
+   },
+   "expect": {
+    "best": [
+     "m5-refinance"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "orbit"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Refinance covers up to J$50M",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p37",
+   "story": "Clinic growing, no collateral, medium",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "health",
+    "size": "medium",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit",
+     "cef",
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "ORBIT priority sector; guarantee for missing collateral",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p38",
+   "story": "Courier firm growing, registering now",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "transport",
+    "size": "micro",
+    "age": "young",
+    "registered": "working",
+    "collateral": "none",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "next"
+   },
+   "basis": "Registration not finished: no loan yet; the advice voucher and the finish-registering steps",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p39",
+   "story": "Large hotel group after the storm, over J$50M",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "tourism",
+    "size": "large",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "gt50"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "now"
+   },
+   "basis": "Above the M5 cap and the MSME size limit; USD-loan note only",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p40",
+   "story": "Animator starting out, registered, wants advice",
+   "answers": {
+    "need": "help",
+    "storm": "no",
+    "sector": "creative",
+    "size": "micro",
+    "age": "new",
+    "registered": "yes",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "cef"
+    ],
+    "tier": "eventually"
+   },
+   "basis": "The advice voucher",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p41",
+   "story": "Small farm restarting after the storm",
+   "answers": {
+    "need": "restart",
+    "storm": "yes",
+    "sector": "agri",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "some",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "m5-reboot"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Reboot is working capital after the storm",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p42",
+   "story": "Garment maker growing, collateral in place",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "manufacturing",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "orbit",
+     "sme"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "Manufacturing is an ORBIT priority sector",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p43",
+   "story": "Retailer storm-hit, rebuilding, J$5-30M, collateral in place",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "retail",
+    "size": "small",
+    "age": "established",
+    "registered": "yes",
+    "collateral": "yes",
+    "amount": "5to30"
+   },
+   "expect": {
+    "best": [
+     "m5-rebuild"
+    ],
+    "mustNotShow": [
+     "orbit",
+     "m5-reboot",
+     "m5-refinance"
+    ],
+    "tier": "now"
+   },
+   "basis": "M5 Rebuild for storm damage; retail is outside ORBIT",
+   "added": "after first fixes"
+  },
+  {
+   "id": "p44",
+   "story": "Informal market vendor in Half Way Tree: not registered, no records, wants to grow.",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "retail",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "lt1",
+    "registered": "no",
+    "records": "no"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "eventually"
+   },
+   "basis": "DBJ checklist needs registration and a Tax Compliance Letter; no records and no business account add two more steps, one taking months.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p45",
+   "story": "Registered micro retailer with some notes on paper, wants J00k to grow.",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "retail",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "lt1",
+    "registered": "yes",
+    "records": "some"
+   },
+   "expect": {
+    "best": [
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "mustNotShow": [],
+    "tier": "now"
+   },
+   "basis": "Registered with tax letter, so loans fit now; tidying records widens options.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p46",
+   "story": "Registered dressmaker still waiting on her tax letter, keeps no records, wants J$3 million.",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "creative",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "2to5",
+    "registered": "working",
+    "records": "no"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "eventually"
+   },
+   "basis": "Tax letter, a business account and months of records: more than two gaps, one of them months.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p47",
+   "story": "Unregistered mechanic with a sales book, wants J00k for tools.",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "transport",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "lt1",
+    "registered": "no",
+    "records": "yes"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Two gaps (register, tax letter), both weeks.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p48",
+   "story": "Registered small caterer, good books, full collateral, wants lighter payments on an old loan; no storm damage.",
+   "answers": {
+    "need": "refinance",
+    "storm": "no",
+    "sector": "tourism",
+    "size": "small",
+    "age": "established",
+    "collateral": "yes",
+    "amount": "2to5",
+    "registered": "yes",
+    "records": "yes"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-refinance",
+     "cef",
+     "micro"
+    ],
+    "tier": "now"
+   },
+   "basis": "Papers in order, but M5 Refinance needs storm damage, the guarantee is for businesses short on collateral and microfinance is for micro businesses, so no loan fits: ready to talk to a bank.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p49",
+   "story": "Registered market stall, tax letter not through yet, wants J$600k to restock.",
+   "answers": {
+    "storm": "no",
+    "sector": "retail",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "restart",
+    "size": "micro",
+    "registered": "working",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "lender-small"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "now"
+   },
+   "basis": "Under J$2M: lender small loans list TRN, not a tax certificate (JNSBL, Access Financial). DBJ loans still need the Tax Compliance Letter.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p50",
+   "story": "Same stall, same papers, but wants J$3 million.",
+   "answers": {
+    "storm": "no",
+    "sector": "retail",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "restart",
+    "size": "micro",
+    "registered": "working",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "lender-small"
+    ],
+    "tier": "next"
+   },
+   "basis": "At J$2M and over JNSBL lists a tax certificate, so no loan fits until the letter comes: one gap, weeks.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p51",
+   "story": "Registered small print shop, no tax letter yet, wants J$1.5M for a printer.",
+   "answers": {
+    "storm": "no",
+    "sector": "creative",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "equipment",
+    "size": "small",
+    "registered": "working",
+    "amount": "1to2"
+   },
+   "expect": {
+    "best": [
+     "lender-small"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "now"
+   },
+   "basis": "J$1 to 2M is under the J$2M line, so the lender small loan fits now.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p52",
+   "story": "Registered micro bakery with its tax letter, wants J$1.5M to grow.",
+   "answers": {
+    "storm": "no",
+    "sector": "agro",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "grow",
+    "size": "micro",
+    "registered": "yes",
+    "amount": "1to2"
+   },
+   "expect": {
+    "best": [
+     "sme",
+     "micro",
+     "cef",
+     "orbit"
+    ],
+    "mustNotShow": [
+     "lender-small"
+    ],
+    "tier": "now"
+   },
+   "basis": "Has the tax letter, so DBJ-backed loans fit; the no-tax-letter lender loan is not shown.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p53",
+   "story": "Unregistered vendor wanting J$300k.",
+   "answers": {
+    "storm": "no",
+    "sector": "retail",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "restart",
+    "size": "micro",
+    "registered": "no",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "lender-small",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "The lender pages don't say whether their no-tax-certificate loans go to unregistered businesses, so the finder doesn't assume it (unconfirmed): register first.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p54",
+   "story": "Registered medium distributor, no tax letter yet, wants J$800k.",
+   "answers": {
+    "storm": "no",
+    "sector": "transport",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "grow",
+    "size": "medium",
+    "registered": "working",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "lender-small"
+    ],
+    "tier": "next"
+   },
+   "basis": "The no-tax-certificate lender loans found are for micro and small businesses.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p55",
+   "story": "Primary ICP: Melissa-hit micro farmer in St. Elizabeth, crops lost, RADA-registered, some sales records, no collateral, wants J$750k to replant.",
+   "answers": {
+    "need": "restart",
+    "storm": "yes",
+    "sector": "agri",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "records": "some",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "m5-reboot"
+    ],
+    "mustNotShow": [
+     "lender-small",
+     "m5-refinance"
+    ],
+    "tier": "now",
+    "summaryHas": [
+     "Readiness: Ready now",
+     "M5 Recovery: Reboot",
+     "Business name:",
+     "Contact (phone or email):"
+    ]
+   },
+   "basis": "M5 Reboot is working capital for storm-hit micro and small businesses; RADA registration counts as registered. Walked through to the loan officer's summary.",
+   "added": "ICP"
+  },
+  {
+   "id": "p56",
+   "story": "Market vendor who isn't sure if she is registered or tax compliant",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "retail",
+    "size": "micro",
+    "age": "established",
+    "registered": "unsure",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Not sure: no tool here can confirm registration or tax status, so no loan shows and the first step is to check"
+  },
+  {
+   "id": "p57",
+   "story": "Storm-hit baker who isn't sure about her tax letter",
+   "answers": {
+    "need": "rebuild",
+    "storm": "yes",
+    "sector": "agro",
+    "size": "micro",
+    "age": "established",
+    "registered": "unsure",
+    "collateral": "none",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Not sure: M5 needs a registered, tax-compliant business, so it waits until she checks"
+  }
+ ]
+}
