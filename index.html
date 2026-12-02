@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Financing Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Financing Finder</h1>
+    <p class="tag">Tell us about your business once. We will help you find financing, see what is missing and understand your next steps.</p>
+  </header>
+  <main>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+    <section id="stage" aria-live="polite"></section>
+  </main>
+  <footer>
+    <p>MVP for the Claude Caribbean Impact Lab. Information only, not financial or legal advice. Rules are in <code>rules.js</code> as of <span id="asof"></span>. Products and lenders set their own requirements, so confirm with the lender before you apply.</p>
+  </footer>
+  <script src="rules.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
